@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="A student-built collection of end-semester study materials.">
+  <title>AFTERCLASS — End-Sem Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Afterclass home"><span class="brand-mark">A<span>•</span></span><span>AFTERCLASS<small>STUDENT NOTES ARCHIVE</small></span></a>
+    <div class="top-meta"><span class="live-dot"></span> END-SEM / RESOURCE INDEX <span class="year">2026</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE REVISION ROOM</div>
+        <h1>One place.<br><em>Less searching.</em></h1>
+        <p class="intro">A student-curated shelf of end-semester materials, gathered subject by subject. Find what you need, open it, get back to studying.</p>
+        <div class="hero-bottom">
+          <div class="stat"><strong id="resourceCount">21</strong><span>RESOURCES</span></div>
+          <div class="stat"><strong>04</strong><span>SUBJECTS</span></div>
+          <div class="stat"><strong>01</strong><span>SEMESTER HUB</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core"><span>AC</span><small>REVISE<br>WITH INTENT</small></div>
+        <div class="orbit-label label-one">NOTES / INDEX</div><div class="orbit-label label-two">STUDY SYSTEM 01</div>
+        <div class="crosshair c1">+</div><div class="crosshair c2">+</div>
+      </div>
+      <div class="hero-index"><span>01 — 04</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="notice">
+      <span class="notice-icon">i</span>
+      <p><strong>A growing collection, not a complete syllabus.</strong> This website currently contains only the materials shared in this collection. It does not contain all notes or guarantee that every unit is covered. Check your class updates and faculty material too.</p>
+    </section>
+
+    <section class="library" id="library">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> THE LIBRARY</div><h2>Pick a subject<span class="accent">.</span></h2></div>
+        <div class="section-aside">SELECT A SHELF<br>TO VIEW ITS FILES</div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search subjects or files..." autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="ALL">ALL <span>04</span></button>
+          <button class="filter" data-filter="PPT">PRESENTATIONS</button>
+          <button class="filter" data-filter="PDF">PDFs</button>
+        </div>
+      </div>
+      <div class="subject-grid" id="subjects"></div>
+      <div class="results-head"><span id="resultLabel">ALL RESOURCES</span><span id="resultCount">21 ITEMS</span></div>
+      <div class="file-list" id="files"></div>
+      <div class="empty" id="empty" hidden>No matching files. Try another search.</div>
+    </section>
+    <section class="closing">
+      <div class="closing-line"></div><div class="eyebrow">A NOTE FROM THE STUDENT SIDE</div>
+      <h2>Share what helps.<br><em>Keep the shelf growing.</em></h2>
+      <p>Have a useful resource that belongs here? Share it with the person maintaining this page so the collection can grow responsibly.</p>
+      <span class="closing-tag">MADE FOR THE LAST-MINUTE REVISION HOURS.</span>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">A<span>•</span></span><span>AFTERCLASS<small>STUDENT NOTES ARCHIVE</small></span></a><span>UNOFFICIAL STUDENT RESOURCE · USE CLASS MATERIAL AS PRIMARY REFERENCE</span><span>© 2026</span></footer>
+  <script src="/app.js"></script>
+</body></html>
